@@ -9,6 +9,10 @@ This directory contains the source-of-truth skill folders for the GitHub reposit
 - Conflict rule: **GitHub remote wins on path conflicts**; resolved changes should sync back to local.
 - New validated local skills should be copied here, then packaged and indexed.
 
+## Remote transcription
+
+- [`remote-mac-whisper`](./remote-mac-whisper/) — Apple Silicon Whisper over SSH with verified SRT return / 远程转写并回传经校验的 SRT。
+
 ## Package list
 
 <!-- package-list:start -->
@@ -74,6 +78,7 @@ This directory contains the source-of-truth skill folders for the GitHub reposit
 - `../packages/output-workspace-cleanup.skill`
 - `../packages/paul-graham-perspective.skill`
 - `../packages/precise-bilingual-subtitle.skill`
+- `../packages/remote-mac-whisper.skill`
 - `../packages/steve-jobs-perspective.skill`
 - `../packages/steve-jobs-skill.skill`
 - `../packages/sun-yuchen-perspective.skill`

@@ -7,6 +7,9 @@ The format is inspired by Keep a Changelog, adapted for skill repositories where
 ## [Unreleased]
 
 ### Added
+- New skill: `skills/remote-mac-whisper/`
+  - Transcribe authorized audio or video on an Apple Silicon Mac using Whisper over SSH. Check hardware and MPS, return an SRT with checksum and timeline validation, and clean up the remote job.
+  - Added the operations guide, CLI, offline tests, and `packages/remote-mac-whisper.skill`.
 - New skill: `skills/london-reception-admissions/`
   - London Reception preparation covering cross-borough routes, year-specific policies, CAF/SIF, clergy evidence, tour-transcript conflicts and submission receipts.
   - Added English/Chinese introductions, anonymised process lessons and an application brief template.

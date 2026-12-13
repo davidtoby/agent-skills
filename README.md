@@ -67,6 +67,8 @@ Use this quick map if you are not sure where to start:
   → [`chinese-pdf-report`](./skills/chinese-pdf-report/)
 - **I have a YouTube link and want a polished report or consulting-style PDF**  
   → [`consulting-pdf-from-youtube`](./skills/consulting-pdf-from-youtube/)
+- **I need an SRT for audio or video with no subtitles, using an authorized Apple Silicon Mac over SSH**
+  → [`remote-mac-whisper`](./skills/remote-mac-whisper/)
 - **My video has no subtitles / I want a Chinese PDF report from any video**  
   → [`chinese-video-transcribe-pdf`](./skills/chinese-video-transcribe-pdf/)
 - **I need bilingual English/Chinese subtitles for a video**  
@@ -107,6 +109,8 @@ Use this quick map if you are not sure where to start:
   → [`chinese-pdf-report`](./skills/chinese-pdf-report/)
 - **我有一个 YouTube 链接，想产出高质量报告或咨询风 PDF**  
   → [`consulting-pdf-from-youtube`](./skills/consulting-pdf-from-youtube/)
+- **我想用另一台 Apple Silicon Mac 远程转写无字幕音视频，并把 SRT 回传本机**
+  → [`remote-mac-whisper`](./skills/remote-mac-whisper/)
 - **视频没有字幕 / 想从任意视频生成中文 PDF 报告**  
   → [`chinese-video-transcribe-pdf`](./skills/chinese-video-transcribe-pdf/)
 - **我需要给视频做中英双语字幕**  
@@ -211,6 +215,7 @@ This repo exists to turn one-off agent heroics into reusable, inspectable, share
 | [`agent-skills-frontmatter-compatibility`](./skills/agent-skills-frontmatter-compatibility/) | Fix brittle SKILL frontmatter issues that break packaging/validation when publishing local skills into this repo / 修复把本地 skill 发布到本仓库时，由脆弱 SKILL frontmatter 引发的打包与校验失败 | compatibility checklist, real repair examples, repo-specific rebuild guidance |
 | [`chinese-pdf-report`](./skills/chinese-pdf-report/) | Generate professional Chinese PDF reports with reliable font rendering on macOS / 生成中文字体更稳、排版更专业的 PDF 报告 | renderer script, troubleshooting, font notes, example assets |
 | [`consulting-pdf-from-youtube`](./skills/consulting-pdf-from-youtube/) | Download a YouTube video, extract transcript/metadata, and export premium PDF report variants / 下载 YouTube 视频、提取字幕与元数据，并导出高端报告风格 PDF | workflow guide, output package reference, style-variant reference |
+| [`remote-mac-whisper`](./skills/remote-mac-whisper/) | Transcribe audio or video over SSH on Apple Silicon and return a verified SRT / 在已授权的 Apple Silicon Mac 上用 Whisper 转写并回传经校验的 SRT | MPS probe, model selection, transcription CLI, offline tests |
 | [`video-bilingual-subtitle-delivery`](./skills/video-bilingual-subtitle-delivery/) | Create, repair, audit, and deliver bilingual subtitles with shared EN/ZH timing / 创建、修复、审计并交付中英双语字幕 | subtitle scripts, workflow docs, troubleshooting, real repair lessons |
 | [`humanizer-zh`](./skills/humanizer-zh/) | Rewrite Chinese text to remove templated AI-writing patterns while preserving meaning, audience, and an authentic human voice / 去除中文文本的模板化 AI 痕迹，同时保留原意、受众与真实表达 | 24-pattern checklist, rewrite workflow, quality rubric; adapted from [op7418/Humanizer-zh](https://github.com/op7418/Humanizer-zh) |
 | [`github-auth-recovery`](./skills/github-auth-recovery/) | Recover from broken GitHub auth/push flows when `gh` is logged out, HTTPS credentials fail, or SSH may already work / 当 `gh` 未登录、HTTPS 凭证失效、但 SSH 可能已可用时，恢复 GitHub push/认证流程 | concise recovery workflow, SSH-vs-HTTPS reference |
@@ -406,6 +411,7 @@ Current packaged artifacts:
 - [`packages/output-workspace-cleanup.skill`](./packages/output-workspace-cleanup.skill)
 - [`packages/paul-graham-perspective.skill`](./packages/paul-graham-perspective.skill)
 - [`packages/precise-bilingual-subtitle.skill`](./packages/precise-bilingual-subtitle.skill)
+- [`packages/remote-mac-whisper.skill`](./packages/remote-mac-whisper.skill)
 - [`packages/steve-jobs-perspective.skill`](./packages/steve-jobs-perspective.skill)
 - [`packages/steve-jobs-skill.skill`](./packages/steve-jobs-skill.skill)
 - [`packages/sun-yuchen-perspective.skill`](./packages/sun-yuchen-perspective.skill)

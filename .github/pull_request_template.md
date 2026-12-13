@@ -25,6 +25,7 @@
 
 - [ ] The skill solves a real problem / 解决真实问题
 - [ ] Trigger conditions are clear / 触发条件清晰
+- [ ] New or substantively updated skills have equivalent English and Simplified Chinese docs / 新增或实质更新的 Skill 有完整且一致的英文和简体中文文档
 - [ ] Scripts were actually run / 脚本实际跑过
 - [ ] References are useful / references 真实有用
 - [ ] Known limitations are documented / 已知限制已记录

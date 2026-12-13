@@ -13,6 +13,8 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -21,3 +23,12 @@ jobs:
 
       - name: Validate skill repository structure, packages, and freshness
         run: python scripts/validate_skills_repo.py
+
+      - name: Test repository maintenance scripts
+        run: python -B -m unittest discover -s tests
+
+      - name: Check bilingual documentation for changed skills
+        if: github.event_name == 'pull_request' || (github.event_name == 'push' && github.event.before != '0000000000000000000000000000000000000000')
+        env:
+          CHANGE_BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: python scripts/check_bilingual_skills.py --base "$CHANGE_BASE"

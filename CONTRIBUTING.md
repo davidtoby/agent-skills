@@ -36,6 +36,20 @@ Keep the skill folder clean. Avoid dumping extra README files inside a single sk
 请尽量保持单个 Skill 目录简洁。除非确有必要，不要在 Skill 内部堆很多额外 README。
 如果示例文件确实能显著提升复用价值，可以加 `assets/`，但不要把仓库变成素材堆放区。
 
+## Bilingual skill standard / Skill 双语规范
+
+All new or substantively updated skills must be fully usable in **English and Simplified Chinese**. An English title or summary of Chinese instructions (or the reverse) is not enough. Leave untouched legacy skills as they are; no bulk migration is required.
+
+- `SKILL.md`: use one single-line `description:` with both languages. After the title and optional language links, use `## English` and `## 简体中文` in that order, with `###` for subsections. In each language, cover the triggers, prerequisites, workflow, safeguards, troubleshooting, and output checks that apply.
+- Use the same language sections in Markdown references, guides, and templates. Use matching facts and examples, and link to the relevant language section. Keep executable scripts and non-language assets shared; when an asset needs explanation, include it in the bilingual guide.
+- Update both versions in the same change. Before publishing, run `python3 scripts/check_bilingual_skills.py --base origin/main` (use the appropriate target branch if not `main`). CI checks structure and minimum prose for changed active skill folders, including changes to scripts; it skips untouched skills and archives. A human reviewer still checks translation quality, completeness, and equivalence.
+
+新增或实质更新的 Skill 必须可用 **英文和简体中文** 独立执行。只翻译标题或摘要，不算完整双语。未改动的旧 Skill 保持原样，不需要批量迁移。
+
+- `SKILL.md` 的 `description:` 保持单行，同时包含两种语言。标题和可选的语言导航之后，依次使用 `## English`、`## 简体中文`，小节用 `###`。两种语言均写全适用的触发条件、前置要求、执行步骤、安全边界、故障处理和验收方法。
+- Markdown 参考资料、指南和模板也使用同样的语言分区。事实和示例保持一致，链接指向对应语言分区。共用脚本和不依赖语言的资产；资产需要解释时，在双语指南中补齐。
+- 同一次改动内同时更新两个版本。发布前运行 `python3 scripts/check_bilingual_skills.py --base origin/main`（目标分支不是 `main` 时用实际目标分支）。CI 检查有改动的活跃 Skill 目录（包括脚本变动），跳过未改动的旧 Skill 和归档，只检查结构和基本正文；译文质量、完整性和语义一致性仍需人工核对。
+
 ## Submission checklist / 提交前检查
 
 - [ ] The skill solves a real task

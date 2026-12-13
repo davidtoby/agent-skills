@@ -11,7 +11,7 @@ This directory contains the source-of-truth skill folders for the GitHub reposit
 
 ## Remote transcription
 
-- [`remote-mac-whisper`](./remote-mac-whisper/) — Apple Silicon Whisper over SSH with verified SRT return / 远程转写并回传经校验的 SRT。
+- [`remote-mac-whisper`](./remote-mac-whisper/) — Apple Silicon Whisper over SSH with verified SRT return / 远程转写并回传经校验的 SRT。 [English guide](./remote-mac-whisper/SKILL.md#english) · [简体中文指南](./remote-mac-whisper/SKILL.md#简体中文)
 
 ## Package list
 

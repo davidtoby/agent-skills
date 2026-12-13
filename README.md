@@ -215,7 +215,7 @@ This repo exists to turn one-off agent heroics into reusable, inspectable, share
 | [`agent-skills-frontmatter-compatibility`](./skills/agent-skills-frontmatter-compatibility/) | Fix brittle SKILL frontmatter issues that break packaging/validation when publishing local skills into this repo / 修复把本地 skill 发布到本仓库时，由脆弱 SKILL frontmatter 引发的打包与校验失败 | compatibility checklist, real repair examples, repo-specific rebuild guidance |
 | [`chinese-pdf-report`](./skills/chinese-pdf-report/) | Generate professional Chinese PDF reports with reliable font rendering on macOS / 生成中文字体更稳、排版更专业的 PDF 报告 | renderer script, troubleshooting, font notes, example assets |
 | [`consulting-pdf-from-youtube`](./skills/consulting-pdf-from-youtube/) | Download a YouTube video, extract transcript/metadata, and export premium PDF report variants / 下载 YouTube 视频、提取字幕与元数据，并导出高端报告风格 PDF | workflow guide, output package reference, style-variant reference |
-| [`remote-mac-whisper`](./skills/remote-mac-whisper/) | Transcribe audio or video over SSH on Apple Silicon and return a verified SRT / 在已授权的 Apple Silicon Mac 上用 Whisper 转写并回传经校验的 SRT | MPS probe, model selection, transcription CLI, offline tests |
+| [`remote-mac-whisper`](./skills/remote-mac-whisper/) | Transcribe audio or video over SSH on Apple Silicon and return a verified SRT / 在已授权的 Apple Silicon Mac 上用 Whisper 转写并回传经校验的 SRT | MPS probe, model selection, transcription CLI, offline tests; [English guide](./skills/remote-mac-whisper/SKILL.md#english) · [简体中文指南](./skills/remote-mac-whisper/SKILL.md#简体中文) |
 | [`video-bilingual-subtitle-delivery`](./skills/video-bilingual-subtitle-delivery/) | Create, repair, audit, and deliver bilingual subtitles with shared EN/ZH timing / 创建、修复、审计并交付中英双语字幕 | subtitle scripts, workflow docs, troubleshooting, real repair lessons |
 | [`humanizer-zh`](./skills/humanizer-zh/) | Rewrite Chinese text to remove templated AI-writing patterns while preserving meaning, audience, and an authentic human voice / 去除中文文本的模板化 AI 痕迹，同时保留原意、受众与真实表达 | 24-pattern checklist, rewrite workflow, quality rubric; adapted from [op7418/Humanizer-zh](https://github.com/op7418/Humanizer-zh) |
 | [`github-auth-recovery`](./skills/github-auth-recovery/) | Recover from broken GitHub auth/push flows when `gh` is logged out, HTTPS credentials fail, or SSH may already work / 当 `gh` 未登录、HTTPS 凭证失效、但 SSH 可能已可用时，恢复 GitHub push/认证流程 | concise recovery workflow, SSH-vs-HTTPS reference |
@@ -796,6 +796,9 @@ A good contribution usually has:
 - 如果带脚本，脚本是真的能跑
 - `references/` 里的内容确实能帮另一个 Agent 少踩坑
 - 如果交付质量重要，要写清楚输出命名与验收方式
+
+New or substantively updated skills must include complete English and Simplified Chinese documentation; unchanged legacy skills are exempt.
+新增或实质更新的 Skill 必须具备完整的英文和简体中文文档；未改动的旧 Skill 不受影响。
 
 Read the full guide: [`CONTRIBUTING.md`](./CONTRIBUTING.md)
 

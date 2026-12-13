@@ -48,6 +48,8 @@ The format is inspired by Keep a Changelog, adapted for skill repositories where
 - Documented Toby's local sync wrapper command `skills-sync` in `SYNC.md`.
 
 ### Changed
+- `remote-mac-whisper` now ships complete English and Simplified Chinese instructions and an operations guide, with the original scripts unchanged.
+- New or substantively updated skills require both languages; changed-skill CI leaves untouched legacy skills alone.
 - Refreshed the published Lark CLI skill snapshot from the current local `lark-cli` 1.0.72 skill library, including expanded reference coverage and updated safety/authentication guidance.
 - Updated `README.md` and `skills/README.md` so the new LiteLLM/OpenClaw gateway skills are discoverable from both the quick-pick section and the catalog.
 - Hardened `opencode-litellm-gemini-provider` with setup/verify scripts that avoid wrapper mode, use config-file secret references, back up existing OpenCode config, and support both `~/TobyLab` and `~/GitHub-Codebase` LiteLLM checkout layouts.

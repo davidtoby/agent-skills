@@ -40,6 +40,12 @@ These skills may be committed to the GitHub repo when they are part of the share
 This namespace does **not** mean "throwaway".
 It means the skill entered the shared library through import/consolidation rather than being authored directly in this repo.
 
+## Bilingual authoring / 双语编写
+
+Before publishing a new or substantively changed skill, follow the [bilingual standard](./CONTRIBUTING.md#bilingual-skill-standard--skill-双语规范) and check the pending changes with `python3 scripts/check_bilingual_skills.py --base origin/main`. Do not convert unchanged legacy skills as part of a sync.
+
+同步发布新增或实质更新的 Skill 前，按[双语规范](./CONTRIBUTING.md#bilingual-skill-standard--skill-双语规范)核对英文和简体中文，并运行上述检查；同步时不要顺带转换未改动的旧 Skill。
+
 ## Recommended sync workflow
 
 1. Clone or update the GitHub repo locally.
